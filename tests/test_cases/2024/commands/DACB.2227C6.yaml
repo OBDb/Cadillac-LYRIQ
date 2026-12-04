@@ -10,5 +10,5 @@ test_cases:
     LYRIQ_SOC_HD: 73.02358
   response: 18DAF1CB056227C6BAF0
 - expected_values:
-    LYRIQ_SOC_HD: 78.4741
-  response: 18DAF1CB056227C6C8E4
+    LYRIQ_SOC_HD: 85.36812
+  response: 18DAF1CB056227C6DA8A

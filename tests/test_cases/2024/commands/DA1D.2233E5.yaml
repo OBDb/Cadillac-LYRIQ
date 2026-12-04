@@ -1,0 +1,5 @@
+command_id: DA1D.2233E5
+test_cases:
+- expected_values:
+    LYRIQ_12V_V: 13.9
+  response: 18DAF11D046233E58B

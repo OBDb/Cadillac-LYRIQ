@@ -1,0 +1,5 @@
+command_id: DA40.40.2240E6
+test_cases:
+- expected_values:
+    LYRIQ_HVBAT_COOL_T2: 18.71875
+  response: 18DAF140056240E60257
