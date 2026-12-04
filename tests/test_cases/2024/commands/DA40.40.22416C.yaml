@@ -1,0 +1,14 @@
+command_id: DA40.40.22416C
+test_cases:
+- expected_values:
+    LYRIQ_HVBAT_GRP1_V: 50.54
+  response: 18DAF1400562416C13BE
+- expected_values:
+    LYRIQ_HVBAT_GRP1_V: 50.74
+  response: 18DAF1400562416C13D2
+- expected_values:
+    LYRIQ_HVBAT_GRP1_V: 50.79
+  response: 18DAF1400562416C13D7
+- expected_values:
+    LYRIQ_HVBAT_GRP1_V: 51.14
+  response: 18DAF1400562416C13FA

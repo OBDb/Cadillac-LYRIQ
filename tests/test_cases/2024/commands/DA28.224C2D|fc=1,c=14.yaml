@@ -4,8 +4,8 @@ test_cases:
     LYRIQ_STEER_ANGLE: 0.99
   response: 142AF12805624C2D002D
 - expected_values:
-    LYRIQ_STEER_ANGLE: 208.186
-  response: 142AF12805624C2D24F7
+    LYRIQ_STEER_ANGLE: 33.748
+  response: 142AF12805624C2D05FE
 - expected_values:
     LYRIQ_STEER_ANGLE: -157.542
   response: 142AF12805624C2DE407
